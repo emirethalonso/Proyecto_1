@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Contacto</title>
+
+<style>
+body { 
+    font-family:Poppins, sans-serif; 
+    background:linear-gradient(120deg,#e1f5fe,#b3e5fc);
+    margin:0;
+}
+.contenido { 
+    width:80%; 
+    margin:auto; 
+    text-align:center;
+    padding-top:20px;
+}
+form {
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    width:70%;
+    margin:auto;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+input, textarea {
+    width:90%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:8px;
+    border:1px solid #90caf9;
+    font-size:15px;
+}
+button {
+    background:#0277bd;
+    color:white;
+    padding:12px 25px;
+    border-radius:8px;
+    border:none;
+    cursor:pointer;
+    font-size:16px;
+}
+button:hover { background:#01579b; }
+
+a { 
+    display:inline-block; 
+    margin-top:25px; 
+    text-decoration:none; 
+    background:#0277bd;
+    color:white;
+    padding:10px 20px;
+    border-radius:8px;
+}
+a:hover { background:#01579b; }
+</style>
+
+</head>
+<body>
+
+<h1 style="text-align:center;">Contacto</h1>
+
+<div class="contenido">
+
+<p>Si deseas más información o tienes dudas, puedes contactarme mediante el siguiente formulario:</p>
+
+<form>
+    <input type="text" placeholder="Tu nombre" required>
+    <input type="email" placeholder="Tu correo" required>
+    <textarea rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+    <button type="submit">Enviar</button>
+</form>
+
+<a href="index.html">Regresar</a>
+
+</div>
+</body>
+</html>
